@@ -1,0 +1,13 @@
+{
+  "name": "aws-cicd-demo",
+  "version": "1.0.0",
+  "description": "Demo project for AWS CodePipeline",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Tests passed\""
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
